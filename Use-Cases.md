@@ -313,7 +313,7 @@ More details can be found here: https://drive.google.com/drive/folders/1nn2RzNTM
 }`
 
 For a patient with disease X, what are some factors (such as genetic features, comorbidities, etc) that could cause sensitivity or resistance to drug Y? 
- - Service Provider
+ - Exploring Agent
 `{
   "message": {
     "query_graph":  {
@@ -373,7 +373,7 @@ For a patient with disease X, what are some factors (such as genetic features, c
 }
 }`
 
-## ARAX
+## What drugs can be repurposed to treat disease X? - Expander Agent
 `{
   "edges": [
     {
