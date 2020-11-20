@@ -369,3 +369,50 @@ Service Provider
     }
 }
 }`
+
+## ARAX
+`{
+  "edges": [
+    {
+      "id": "qg3",
+      "negated": null,
+      "relation": null,
+      "source_id": "qg1",
+      "target_id": "qg2",
+      "type": "molecularly_interacts_with"
+    },
+    {
+      "id": "qg4",
+      "negated": null,
+      "relation": null,
+      "source_id": "qg2",
+      "target_id": "qg0",
+      "type": null
+    }
+  ],
+  "nodes": [
+    {
+      "id": "qg0",
+      "is_set": null,
+      "name": "neutropenia",
+      "curie": "MONDO:0001475",
+      "type": "disease"
+    },
+    {
+      "id": "qg1",
+      "is_set": null,
+      "name": null,
+      "desc": "Generic chemical_substance",
+      "curie": null,
+      "type": "chemical_substance"
+    },
+    {
+      "id": "qg2",
+      "is_set": "true",
+      "name": null,
+      "desc": "Generic protein",
+      "curie": null,
+      "type": "protein"
+    }
+  ]
+}`
