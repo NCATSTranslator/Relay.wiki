@@ -191,6 +191,7 @@
 
 ## Current Phase 3+ Approved Treatments for Alzheimer’s Disease - Unsecret Agent
 [Drug] ----> Alzheimer’s Disease
+
 `
 {
   “message”: {
@@ -219,6 +220,7 @@
 
 ## Finding Alzheimer’s Associated Genes - Unsecret Agent
 [Gene/Gene-Product] ----> Alzheimer’s Disease
+
 `{
   “message”: {
     “query_graph”: {
@@ -254,6 +256,8 @@
 
 ## Proposing New Potential Alzheimer’s Disease Therapies - Unsecret Agent
 [Phase 3 FDA Approved Drug for non-Alzhiemer’s Disease Treatment ] --targets--> [Gene/Gene-Product] --associated-with--> Alzheimer’s Disease 
+
+
 `{
   “message”: {
     “query_graph”: {
