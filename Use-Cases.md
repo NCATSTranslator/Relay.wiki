@@ -1,3 +1,5 @@
+Use cases gathered from the September 2020 Translator Relay
+More details can be found here: https://drive.google.com/drive/folders/1nn2RzNTMo72BcWA9VdcNOFR0JGjCm8la?usp=sharing
 ## Asthma Loop Short - Ranking Agent - Aragorn
 `{
     "edges": [
@@ -310,7 +312,8 @@
   }
 }`
 
-Service Provider
+For a patient with disease X, what are some factors (such as genetic features, comorbidities, etc) that could cause sensitivity or resistance to drug Y? 
+ - Service Provider
 `{
   "message": {
     "query_graph":  {
