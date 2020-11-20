@@ -309,3 +309,63 @@
     }
   }
 }`
+
+Service Provider
+`{
+  "message": {
+    "query_graph":  {
+        "edges": [
+            {
+                "id": "e00",
+                "source_id": "n00",
+                "target_id": "n01",
+                "filter": {
+                    "ngd": {
+                        "<": 0.6
+                    }
+                }
+            },
+            {
+                "id": "e01",
+                "source_id": "n00",
+                "target_id": "n02"
+            },
+            {
+                "id": "e02",
+                "source_id": "n01",
+                "target_id": "n03",
+                "relation": "gene_has_variant_that_contributes_to_drug_response_association",
+                "filter": {
+                    "disease_context": {
+                        "=": "MONDO:0006256"
+                    }
+                }
+            },
+            {
+                "id": "e03",
+                "source_id": "n02",
+                "target_id": "n03"
+            }
+        ],
+        "nodes": [
+            {
+                "curie": "MONDO:0007254",
+                "id": "n00",
+                "type": "disease"
+            },
+            {
+                "id": "n01",
+                "type": "gene"
+            },
+            {
+                "id": "n02",
+                "type": "sequence_variant"
+            },
+            {
+                "id": "n03",
+                "type": "chemical_substance"
+            }
+        ]
+    }
+}
+}`
