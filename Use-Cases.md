@@ -99,31 +99,7 @@ More details can be found here: https://drive.google.com/drive/folders/1nn2RzNTM
 }`
 
 ## What genes are associated with disease X? - Explanatory Agent 
-`{
- "message": {
-   "query_graph": {
-     "edges": [
-       {
-         "id": "e00",
-         "source_id": "n00",
-         "target_id": "n01",
-         "type": "associated"
-       }
-     ],
-     "nodes": [
-       {
-         "curie": "EFO:0004465",
-         "id": "n00",
-         "type": "disease"
-       },
-       {
-         "id": "n01",
-         "type": "gene"
-       }
-     ]
-   }
- }
-}`
+[Explanatory-genes-disease](https://github.com/NCATSTranslator/Relay/wiki/Explanatory-genes-disease)
 
 ## Compound-Disease-Disease - (im)Proving Agent
 `{
