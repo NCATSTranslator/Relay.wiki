@@ -1,6 +1,6 @@
 What genes are associated with disease X? - Explanatory Agent
 
-``{
+`{
  "message": {
    "query_graph": {
      "edges": [
