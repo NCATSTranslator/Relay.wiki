@@ -1,6 +1,9 @@
 # Pain/Drugs
 [Data Spelunking: Pain Points for Pain Meds](https://docs.google.com/document/d/1IAUw-LNjB7HYR3BxOYQI5ha1sHSQQ6VzyPwpZaGrz6U/edit?usp=sharing) 
 
+https://ars.transltr.io/ars/api/messages/ad4e5b34-f286-45d7-8e25-f3cba50774a8
+https://ars.transltr.io/ars/api/messages/ad4e5b34-f286-45d7-8e25-f3cba50774a8?trace=y
+
 ## ARS Actors:
 **KP Molecular**
 - Edges: 50
