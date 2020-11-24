@@ -1,3 +1,6 @@
+#Explanatory genes/disease
+[Explanatory-genes-disease](https://github.com/NCATSTranslator/Relay/wiki/Explanatory-genes-disease)
+
 # Pain/Drugs
 [Data Spelunking: Pain Points for Pain Meds](https://docs.google.com/document/d/1IAUw-LNjB7HYR3BxOYQI5ha1sHSQQ6VzyPwpZaGrz6U/edit?usp=sharing) 
 
