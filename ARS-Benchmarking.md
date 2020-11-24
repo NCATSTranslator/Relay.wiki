@@ -4,6 +4,31 @@
 https://ars.transltr.io/ars/api/messages/ad4e5b34-f286-45d7-8e25-f3cba50774a8
 https://ars.transltr.io/ars/api/messages/ad4e5b34-f286-45d7-8e25-f3cba50774a8?trace=y
 
+`{
+            "message": {
+                "query_graph": {
+                    "edges": [
+                        {
+                            "id": "e00",
+                            "source_id": "n00",
+                            "target_id": "n01",
+                            "type": "treated_by"
+                        }
+                    ],
+                    "nodes": [
+                        {
+                            "curie": "MONDO:0021668",
+                            "id": "n00",
+                            "type": "disease"
+                        },
+                        {
+                            "id": "n01",
+                            "type": "chemical_substance"
+                        }
+                    ]
+                }
+            }`
+
 ## ARS Actors:
 **KP Molecular**
 - Edges: 50
