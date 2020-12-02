@@ -172,24 +172,24 @@ More details can be found here: https://drive.google.com/drive/folders/1nn2RzNTM
 
 `
 {
-  “message”: {
-    “query_graph”: {
-      “nodes”: [                
+  "message": {
+    "query_graph": {
+      "nodes": [                
         {
-          “id”: “n1”,
-          “type”: “biolink:Drug”
+          "id": "n1",
+          "type": "biolink:Drug"
         },
         {
-          “id”: “n2”,
-          “curie”: “UMLS:C0002395”
+          "id": "n2",
+          "curie": "UMLS:C0002395"
         }
       ],
-      “edges”: [               
+      "edges": [               
         {
-          “id”: “e1",
-          “type”: “clinically_tested_approved_unknown_phase”,
-          “source_id”: “n1",
-          “target_id”: “n2"
+          "id": "e1",
+          "type": "clinically_tested_approved_unknown_phase",
+          "source_id": "n1",
+          "target_id": "n2"
         }
       ]
     }
@@ -200,31 +200,31 @@ More details can be found here: https://drive.google.com/drive/folders/1nn2RzNTM
 [Gene/Gene-Product] ----> Alzheimer’s Disease
 
 `{
-  “message”: {
-    “query_graph”: {
-      “nodes”: [
+  "message": {
+    "query_graph": {
+      "nodes": [
         {
-          “id”: “n1”,
-          “type”: [“biolink:Gene”,
-                   “biolink:GeneGrouping”,
-                   “biolink:GeneProduct”,
-                   “biolink:Protein”]
+          "id": "n1",
+          "type": ["biolink:Gene",
+                   "biolink:GeneGrouping",
+                   "biolink:GeneProduct",
+                   "biolink:Protein"]
         },
         {
-          “id”: “n2",
-          “curie”: “DOID:10652"
+          "id": "n2",
+          "curie": "DOID:10652"
         }
       ],
-      “edges”: [
+      "edges": [
         {
-          “id”: “e1”,
-          “type”: [“gene_mapped_to_disease”,
-                   “gene_involved_in_pathogenesis_of_disease”,
-                   “gene_associated_with_disease”,
-                   “associated_with_disease”,
-                   “INVERTED:disease_has_basis_in_dysfunction_of”],
-          “source_id”: “n1”,
-          “target_id”: “n2”
+          "id": "e1",
+          "type": ["gene_mapped_to_disease",
+                   "gene_involved_in_pathogenesis_of_disease",
+                   "gene_associated_with_disease",
+                   "associated_with_disease",
+                   "INVERTED:disease_has_basis_in_dysfunction_of"],
+          "source_id": "n1",
+          "target_id": "n2"
         }
       ]
     }
@@ -237,51 +237,51 @@ More details can be found here: https://drive.google.com/drive/folders/1nn2RzNTM
 
 
 `{
-  “message”: {
-    “query_graph”: {
-      “nodes”: [
+  "message": {
+    "query_graph": {
+      "nodes": [
         {
-          “id”: “n0",
-          “type”:“biolink:Drug”          
+          "id": "n0",
+          "type":"biolink:Drug"          
         },
         {
-          “id”: “n1",
-          “type”: [“biolink:Gene”,
-                   “biolink:GeneGrouping”,
-                   “biolink:GeneProduct”,
-                   “biolink:Protein”]
+          "id": "n1",
+          "type": ["biolink:Gene",
+                   "biolink:GeneGrouping",
+                   "biolink:GeneProduct",
+                   "biolink:Protein"]
         },
         {
-          “id”: “n2”,
-          “curie”: “DOID:10652”
+          "id": "n2",
+          "curie": "DOID:10652"
         },
         {
-          “id”: “n3”,
-          “type”: “disease”
+          "id": "n3",
+          "type": "disease"
         }
       ],
-      “edges”: [
+      "edges": [
         {
-          “id”: “e0",
-          “type” : “target”,
-          “source_id”: “n0",
-          “target_id”: “n1"
+          "id": "e0",
+          "type" : "target",
+          "source_id": "n0",
+          "target_id": "n1"
         },
         {
-          “id”: “e1",
-          “type”: [“gene_mapped_to_disease”,
-                   “gene_involved_in_pathogenesis_of_disease”,
-                   “gene_associated_with_disease”,
-                   “associated_with_disease”,
-                   “INVERTED:disease_has_basis_in_dysfunction_of”],
-          “source_id”: “n1",
-          “target_id”: “n2"
+          "id": "e1",
+          "type": ["gene_mapped_to_disease",
+                   "gene_involved_in_pathogenesis_of_disease",
+                   "gene_associated_with_disease",
+                   "associated_with_disease",
+                   "INVERTED:disease_has_basis_in_dysfunction_of"],
+          "source_id": "n1",
+          "target_id": "n2"
         },
         {
-          “id”: “e2",
-          “type”: “clinically_tested_approved_unknown_phase”,
-          “source_id”: “n0",
-          “target_id”: “n3"
+          "id": "e2",
+          "type": "clinically_tested_approved_unknown_phase",
+          "source_id": "n0",
+          "target_id": "n3"
         }
       ]
     }
