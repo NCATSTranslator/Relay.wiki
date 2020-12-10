@@ -101,3 +101,39 @@ What drugs treat pain?
   }
 }
 ```
+Drugs related to genes related to breast cancer
+```
+{
+    "message":{
+        "query_graph": {
+            "nodes": [
+            {
+                "id": "n0",
+                "type": "disease",
+                "curie":"MONDO:0007254"
+            },
+            {
+                "id": "n1",
+                "type": "gene"
+            },
+            {
+                "id": "n2",
+                "type": "drug"
+            }
+            ],
+            "edges": [
+            {
+                "id": "e0",
+                "source_id": "n0",
+                "target_id": "n1"
+            },
+            {
+                "id": "e1",
+                "source_id": "n1",
+                "target_id": "n2"
+            }
+            ]
+        }
+    }
+}
+```
